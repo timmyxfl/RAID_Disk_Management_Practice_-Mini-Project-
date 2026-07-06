@@ -1,7 +1,7 @@
 <h1>RAID Disk Management Practice</h1>
 
 <h2>Description</h2>
-In this mini project, I use Disk Management in Windows to manage RAID arrays to simulate a failed disk and recovering from that.
+In this mini project, I use Disk Management in Windows to manage RAID arrays for the purpose of simulating a failed disk and recovering from that.
 <br />
 
 <h2>What I Learned</h2>
